@@ -20,12 +20,12 @@
     "styled-components": "6.5.3"
   },
   "devDependencies": {
-    "@antfu/eslint-config": "0.27.0",
+    "@antfu/eslint-config": "10.0.0",
     "@types/react": "18.3.31",
     "@types/react-dom": "18.3.7",
     "@types/styled-components": "5.1.36",
     "@vitejs/plugin-react": "6.1.1",
-    "eslint": "8.25.0",
+    "eslint": "10.17.0",
     "typescript": "6.0.3",
     "unocss": "66.10.5",
     "vite": "8.3.2"
